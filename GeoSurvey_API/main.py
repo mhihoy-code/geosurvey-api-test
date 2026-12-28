@@ -5,7 +5,12 @@ from pydantic import BaseModel, Field, model_validator
 app = FastAPI(
     title="GeoSurvey API",
     description="Geodetic calculations and coordinate transformations",
-    version="1.0"
+    version="1.0",
+    servers=[
+        {
+            "url": "https://geosurvey-api-test.vercel.app"
+        }
+    ]
 )
 
 geod = Geod(ellps="WGS84")
