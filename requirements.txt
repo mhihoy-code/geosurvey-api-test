@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pyproj
+geographiclib
+rasterio
+python-multipart
